@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calorie Calc</string>
+    <string name="lang_ko">KO</string>
+    <string name="lang_en">EN</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="undo">Undo</string>
+
+    <!-- Hero -->
+    <string name="hero_pre">Snap it.</string>
+    <string name="hero_accent">Count it.</string>
+    <string name="hero_sub">Take a picture of your food and get its potential calories per serving — as an honest range, with the reasoning shown.</string>
+
+    <!-- Daily goal -->
+    <string name="goal_title">Daily goal</string>
+    <string name="goal_left">%1$s kcal left</string>
+    <string name="goal_over">%1$s kcal over</string>
+    <string name="goal_reached">Goal reached</string>
+    <string name="goal_edit_hint">Edit goal</string>
+    <string name="goal_dialog_title">Daily calorie goal</string>
+    <string name="goal_invalid">Enter a number between 800 and 6,000</string>
+    <string name="goal_quick_label">Quick pick</string>
+    <string name="kcal_unit">kcal</string>
+    <string name="macro_protein">Protein</string>
+    <string name="macro_carbs">Carbs</string>
+    <string name="macro_fat">Fat</string>
+    <string name="macro_short_p">P</string>
+    <string name="macro_short_c">C</string>
+    <string name="macro_short_f">F</string>
+
+    <!-- Photo -->
+    <string name="photo_card_title">One plate, one photo</string>
+    <string name="photo_card_body">Fill the frame with the serving you\u2019ll eat. A nutrition label in shot works too — its per-serving calories get used directly.</string>
+    <string name="take_photo">Take a photo</string>
+    <string name="upload">Upload</string>
+    <string name="processing">Reading photo…</string>
+    <string name="barcode_looking_up">Looking up barcode…</string>
+    <string name="label_no_calories">Couldn\u2019t read a calorie number from this label. Try again closer, or search the food below.</string>
+    <string name="photo_no_match">Couldn\u2019t find a barcode or label in this photo. Search the food below for an estimate.</string>
+    <string name="barcode_not_found">Barcode not found in the free Open Food Facts database. Search below or add it as a custom food.</string>
+    <string name="barcode_offline">Couldn\u2019t reach Open Food Facts. Check your connection or search below.</string>
+    <string name="lens_button">Check with Google Lens</string>
+    <string name="lens_note">Optional second opinion. Nothing leaves your phone until you open Google Lens yourself.</string>
+    <string name="disclaimer">Estimates only — not medical or nutrition advice.</string>
+
+    <!-- Search -->
+    <string name="search_title">No photo? Type the food.</string>
+    <string name="search_placeholder">e.g. chicken burrito</string>
+    <string name="search_meta">%1$d foods · English &amp; Korean — works offline</string>
+    <string name="search_empty">No match. Add it as a custom food below.</string>
+    <string name="add_custom">Add a custom food</string>
+
+    <!-- Portion sheet -->
+    <string name="portion_title">How much?</string>
+    <string name="portion_serving">Serving</string>
+    <string name="portion_custom">Custom ×</string>
+    <string name="add_to_log">Add to log</string>
+    <string name="food_name">Food name</string>
+    <string name="food_name_hint">e.g. Mom’s kimchi jjigae</string>
+    <string name="custom_calories">Calories (kcal)</string>
+    <string name="custom_serving">Serving (optional)</string>
+    <string name="custom_macro_hint">Optional — protein / carbs / fat (g)</string>
+    <string name="custom_invalid">Enter a food name and calories.</string>
+
+    <!-- Log -->
+    <string name="log_title">Your log</string>
+    <string name="log_empty">Nothing logged yet. Snap a photo or search a food to start.</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="deleted">Removed</string>
+    <string name="delete_content_desc">Delete entry</string>
+    <string name="prev_day">Previous day</string>
+    <string name="next_day">Next day</string>
+    <string name="source_db">Food database</string>
+    <string name="source_label">Nutrition label</string>
+    <string name="source_barcode">Open Food Facts</string>
+    <string name="source_custom">Custom food</string>
+    <string name="range_fmt">%1$d–%2$d kcal</string>
+    <string name="portion_x">×%1$s</string>
+
+    <!-- Camera -->
+    <string name="cam_title">Scan barcode or label</string>
+    <string name="cam_hint">Point at a barcode or a Nutrition Facts label, then tap the shutter.</string>
+    <string name="cam_reading">Reading…</string>
+    <string name="cam_denied_title">Camera access needed</string>
+    <string name="cam_denied_body">Allow camera access in Settings to scan barcodes and labels — or go back and upload a photo instead.</string>
+    <string name="cam_open_settings">Open Settings</string>
+    <string name="cam_back">Back</string>
+</resources>
