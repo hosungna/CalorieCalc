@@ -19,6 +19,11 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0.0"
+        ndk {
+            // Phones ship arm64-v8a (+ 32-bit armeabi-v7a); dropping the x86/x86_64 emulator-only
+            // ABIs keeps the app bundle small (17 MB instead of 36 MB).
+            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+        }
     }
 
     bundle {
